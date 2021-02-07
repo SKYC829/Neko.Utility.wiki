@@ -70,5 +70,4 @@ static void PrintName()
 </details>
 
 [Back to Top](#Top)  
-[Back to Index](https://github.com/SKYC829/Neko.Utility/wiki/Neko.Utility-Index)  
 [Back to Home](https://github.com/SKYC829/Neko.Utility/wiki)
