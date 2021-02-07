@@ -1,6 +1,6 @@
 ## Project Index
 * ### Neko.Utility.Common
-  > InvokeCode  
+  > [InvokeCode](https://github.com/SKYC829/Neko.Utility/wiki/InvokeCode)  
   > QbCodeUtil  
   > RandomUtil  
   > ReferenceUtil  
