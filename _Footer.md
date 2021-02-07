@@ -1,0 +1,1 @@
+[Back to Index](https://github.com/SKYC829/Neko.Utility/wiki/Neko.Utility-Index)
