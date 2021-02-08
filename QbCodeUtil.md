@@ -55,7 +55,7 @@ Using nuget dll > ZXing.Net.Bindings.Windows.Compatibility; // Contains a defaul
             qrcode.Save("qrcode.png", ImageFormat.Png);
             Console.WriteLine(new FileInfo("./qrcode.png").FullName);
             //generate a barcode
-            Bitmap barcode = QbCodeUtil.GenerateBarCode("https://github.com/SKYC829/Neko.Utility");
+            Bitmap barcode = QbCodeUtil.GenerateBarCode("https://github.com/SKYC829/Neko.Utility"); // barcode not recommand set a large content because it will not be deceted by code scanner
             barcode.Save("barcode.bmp", ImageFormat.Bmp);
             Console.WriteLine(new FileInfo("./barcode.bmp").FullName);
             /*
