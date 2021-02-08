@@ -3,7 +3,7 @@ Welcome to the Neko.Utility wiki!
 * ### Neko.Utility.Common
   > [InvokeCode](https://github.com/SKYC829/Neko.Utility/wiki/InvokeCode)  
   > [QbCodeUtil](https://github.com/SKYC829/Neko.Utility/wiki/QbCodeUtil)  
-  > RandomUtil  
+  > [RandomUtil](https://github.com/SKYC829/Neko.Utility/wiki/RandomUtil)  
   > ReferenceUtil  
   > SerializeUtil  
 * ### Neko.Utility.Data
