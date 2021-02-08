@@ -13,7 +13,7 @@
  >  
  > int[] Next(int,bool) // Random generates a number array, the item of array will have repeat if canRepeat is true  
  >  
- > string GenerateRandomNo(int) // Random generates a string with specied length.  
+ > string GenerateRandomNo(int) // Random generates a string with specified length.  
  >  
  > TItem Draw<TItem>(IDictionary<TItem,double>,int) // Returns the first few item with the largest weight according to the dictionary  
  >  
