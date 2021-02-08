@@ -26,6 +26,7 @@
 <details>
 <summary>View CSharp Code</summary>
 
+``` C#
         /// <summary>
         /// Generate RandomNo and Number array
         /// </summary>
@@ -73,6 +74,8 @@
              * Cookie , Lamborghini , hot dog ,
              */
         }
+
+```
 
 </details>
 
