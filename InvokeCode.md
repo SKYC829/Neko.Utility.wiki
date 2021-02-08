@@ -8,6 +8,9 @@
  > bool IsFinaly // A flag means current delegate code is the last one in the sequence or not
 
 ## Methods
+<details>
+<summary>Expand</summary>
+
  > void Add(Delegate) // Adds a delegate code to the end of code sequence  
  >  
  > void Shift(Delegate) // Inserts a delegate code to the top of code sequence  
@@ -31,6 +34,7 @@
  > void ExecuteNext() // Execute the first delegate code in the sequence  
  >  
  > void Execute() // Loop execute the delegate code in the sequence  
+</details>
 ## How to use?
 <details>
 <summary>View CSharp Code</summary>
