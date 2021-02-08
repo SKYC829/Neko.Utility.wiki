@@ -1,4 +1,6 @@
-Welcome to the Neko.Utility wiki!
+Welcome to the Neko.Utility wiki!  
+Thank you very much for using and reading!  
+Please help me improve this document or suggest your use!  ^_^
 ## Project Index
 * ### Neko.Utility.Common
   > [InvokeCode](https://github.com/SKYC829/Neko.Utility/wiki/InvokeCode)  
