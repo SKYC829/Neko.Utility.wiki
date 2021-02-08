@@ -36,7 +36,7 @@
  > void Execute() // Loop execute the delegate code in the sequence  
 </details>
 
-## How to use?
+## How to use it?
 <details>
 <summary>View CSharp Code</summary>
 
@@ -48,8 +48,8 @@ static void Main(string[] args)
     // Init a InvokeCode object
     InvokeCode invoker = new InvokeCode(); 
     //add methodA and methodB into delegate code sequence
-    invoker.Add(PrintHello);
-    invoker.Add(PrintName);
+    invoker.Add(new Action(PrintHello));
+    invoker.Add(new Action(PrintName));
     // loop execute the delegate code sequence and observed the console output
     invoker.Execute();
     // Use Console.ReadLine() to suspend the console window in linux
