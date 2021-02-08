@@ -55,21 +55,28 @@ Using nuget dll > ZXing.Net.Bindings.Windows.Compatibility; // Contains a defaul
             qrcode.Save("qrcode.png", ImageFormat.Png);
             Console.WriteLine(new FileInfo("./qrcode.png").FullName);
             //generate a barcode
-            Bitmap barcode = QbCodeUtil.GenerateBarCode("https://github.com/SKYC829/Neko.Utility"); // barcode not recommand set a large content because it will not be deceted by code scanner
+            Bitmap barcode = QbCodeUtil.GenerateBarCode("1024-2048-4096); // barcode not recommand set a large content because it will not be deceted by code scanner
             barcode.Save("barcode.bmp", ImageFormat.Bmp);
             Console.WriteLine(new FileInfo("./barcode.bmp").FullName);
+            //decode
+            Console.WriteLine(QbCodeUtil.ReadCode("./logoQrcode.jpg"));
+            Console.WriteLine(QbCodeUtil.ReadCode("./qrcode.png"));
+            Console.WriteLine(QbCodeUtil.ReadCode("./barcode.bmp"));
             /*
              * Console window possible output like this example:
              * $YourDir$\logoQrcode.jpg
              * $YourDir$\qrcode.png
              * $YourDir$\barcode.bmp
+             * https://github.com/SKYC829/Neko.Utility
+             * https://github.com/SKYC829/Neko.Utility
+             * 1024-2048-4096
              */
         }
 
 ```
  ### Example preview  
  * barcode example:  
- ![barcode example](https://upload.cc/i1/2021/02/08/G2yAHc.bmp)  
+ ![barcode example](https://upload.cc/i1/2021/02/08/IYgML8.bmp)  
  * logo qrcode example:  
  ![logoqrcode example](https://upload.cc/i1/2021/02/08/Pb6Ad4.jpg)  
  * qrcode example:  
