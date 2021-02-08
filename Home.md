@@ -5,7 +5,7 @@ Welcome to the Neko.Utility wiki!
   > [QbCodeUtil](https://github.com/SKYC829/Neko.Utility/wiki/QbCodeUtil)  
   > [RandomUtil](https://github.com/SKYC829/Neko.Utility/wiki/RandomUtil)  
   > [ReferenceUtil](https://github.com/SKYC829/Neko.Utility/wiki/ReferenceUtil)  
-  > SerializeUtil  
+  > [SerializeUtil](https://github.com/SKYC829/Neko.Utility/wiki/SerializeUtil)  
 * ### Neko.Utility.Data
   > DictionaryUtil  
   > EnumUtil  
