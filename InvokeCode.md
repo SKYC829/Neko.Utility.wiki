@@ -9,7 +9,7 @@
 
 ## Methods
 <details>
-<summary>Expand</summary>
+<summary>Unfold</summary>
 
  > void Add(Delegate) // Adds a delegate code to the end of code sequence  
  >  
@@ -35,6 +35,7 @@
  >  
  > void Execute() // Loop execute the delegate code in the sequence  
 </details>
+
 ## How to use?
 <details>
 <summary>View CSharp Code</summary>
