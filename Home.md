@@ -2,7 +2,7 @@ Welcome to the Neko.Utility wiki!
 ## Project Index
 * ### Neko.Utility.Common
   > [InvokeCode](https://github.com/SKYC829/Neko.Utility/wiki/InvokeCode)  
-  > QbCodeUtil  
+  > [QbCodeUtil](https://github.com/SKYC829/Neko.Utility/wiki/QbCodeUtil)  
   > RandomUtil  
   > ReferenceUtil  
   > SerializeUtil  
