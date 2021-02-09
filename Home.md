@@ -9,7 +9,7 @@ Please help me improve this document or suggest your use!  ^_^
   > [ReferenceUtil](https://github.com/SKYC829/Neko.Utility/wiki/ReferenceUtil)  
   > [SerializeUtil](https://github.com/SKYC829/Neko.Utility/wiki/SerializeUtil)  
 * ### Neko.Utility.Data
-  > DictionaryUtil  
+  > [DictionaryUtil](https://github.com/SKYC829/Neko.Utility/wiki/DictionaryUtil)  
   > EnumUtil  
   > ObjectUtil  
   > RowUtil  
