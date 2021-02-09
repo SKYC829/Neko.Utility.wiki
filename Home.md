@@ -10,7 +10,7 @@ Please help me improve this document or suggest your use!  ^_^
   > [SerializeUtil](https://github.com/SKYC829/Neko.Utility/wiki/SerializeUtil)  
 * ### Neko.Utility.Data
   > [DictionaryUtil](https://github.com/SKYC829/Neko.Utility/wiki/DictionaryUtil)  
-  > EnumUtil  
+  > [EnumUtil](https://github.com/SKYC829/Neko.Utility/wiki/EnumUtil)  
   > ObjectUtil  
   > RowUtil  
   > StringUtil  
