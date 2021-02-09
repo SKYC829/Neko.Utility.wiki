@@ -61,3 +61,7 @@
         }
 ```
 </details>
+
+
+[Back to Top](#Top)  
+[Back to Home](https://github.com/SKYC829/Neko.Utility/wiki)
