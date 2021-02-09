@@ -32,11 +32,17 @@
 ```
 ### Use EnumUtil
 ``` C#
+        /// <summary>
+        /// Convert to an enum quickly
+        /// </summary>
+        static void EnumExample()
+        {
             Console.WriteLine(EnumUtil.Convert<TestEnum>("1"));
             /*
              * Console window possible output like this example:
              * FlagB
              */
+        }
 ```
 </details>
 
