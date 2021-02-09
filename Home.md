@@ -11,9 +11,9 @@ Please help me improve this document or suggest your use!  ^_^
 * ### Neko.Utility.Data
   > [DictionaryUtil](https://github.com/SKYC829/Neko.Utility/wiki/DictionaryUtil)  
   > [EnumUtil](https://github.com/SKYC829/Neko.Utility/wiki/EnumUtil)  
-  > ObjectUtil  
-  > RowUtil  
-  > StringUtil  
+  > [ObjectUtil](https://github.com/SKYC829/Neko.Utility/wiki/ObjectUtil)  
+  > [RowUtil](https://github.com/SKYC829/Neko.Utility/wiki/RowUtil)  
+  > [StringUtil](https://github.com/SKYC829/Neko.Utility/wiki/StringUtil)  
 * ### Neko.Utility.IO
   > EncryptionUtil  
   > RegularUtil  
