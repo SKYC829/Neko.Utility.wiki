@@ -35,3 +35,7 @@ Console.WriteLine(RegularUtil.VerifyIsMatch(str,RegularDefaults.EMAIL));
  * RegularUtil.VerifyPhone(string) only supports the China Phone number  
  * RegularUtil.VerifyIDCard(string) only supports the China IdCard (Include the length of 15 and 18)  
  * RegularUtil.VerifyIDCardStrong(string) will verifies the IdCard number by standard [GB11643-1999](http://www.gb688.cn/bzgk/gb/newGbInfo?hcno=080D6FBF2BB468F9007657F26D60013E)  
+
+
+[Back to Top](#Top)  
+[Back to Home](https://github.com/SKYC829/Neko.Utility/wiki)
