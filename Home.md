@@ -20,9 +20,9 @@ Please help me improve this document or suggest your use!  ^_^
   > [XmlUtil](https://github.com/SKYC829/Neko.Utility/wiki/XmlUtil)  
   > [ZipUtil](https://github.com/SKYC829/Neko.Utility/wiki/ZipUtil)  
 * ### Neko.Utility.IO.Logging
-  > INekoLogger  
-  > LogDate  
-  > LogUtil  
+  > [INekoLogger](https://github.com/SKYC829/Neko.Utility/wiki/NekoLog)  
+  > [LogDate](https://github.com/SKYC829/Neko.Utility/wiki/NekoLog)  
+  > [LogUtil](https://github.com/SKYC829/Neko.Utility/wiki/NekoLog)  
 * ### Neko.Utility.Net
   > EmailUtil  
   > HttpUtil  
