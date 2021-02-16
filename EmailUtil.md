@@ -1,6 +1,8 @@
 ## EmailUtil
 <p id="Top">a project for send email</p>
 
+***
+
 ## Properties
  > string SenderNickName  
  > string MailTitle  
